@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Subham Das — software, with a pulse</title>
+  <meta name="description" content="Portfolio of Subham Das. Software engineer. Watch out for miku." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="paper-bg" aria-hidden="true"></div>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <div class="wrap">
+      <a href="#top" class="logo">subham.das<span class="caret"></span></a>
+      <nav class="nav-links">
+        <a href="#about"><span>01</span> about</a>
+        <a href="#work"><span>02</span> work</a>
+        <a href="#log"><span>03</span> log</a>
+        <a href="#stack"><span>04</span> stack</a>
+        <a href="#contact"><span>05</span> say hi</a>
+      </nav>
+      <div class="status"><i class="dot"></i><span>open to work</span><span class="sep t">·</span><span class="t" id="clock">--:--</span></div>
+    </div>
+  </header>
+
+  <div class="gutter" id="gutter" aria-hidden="true"></div>
+
+  <main id="main">
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="top" data-sec="hi">
+    <div class="wrap">
+      <div>
+        <div class="prompt"><span class="path">~/subham</span> $ <span class="typed" id="typed"></span></div>
+        <h1>
+          <span class="line"><span>Subham</span></span>
+          <span class="line"><span>Das<span class="amp">.</span></span></span>
+        </h1>
+        <p class="lede">
+          Software engineer who builds things that feel <em>alive</em> —
+          <span class="hl">fast, considered, and a little bit playful.</span>
+          I like the bit where a good idea turns into something people actually use.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-dark" href="#work">see the work <kbd>↓</kbd></a>
+          <a class="btn btn-ghost" href="#contact">get in touch</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>Currently</b>Software Engineer</div>
+          <div><b>Focus</b>Full-stack · AI tools</div>
+          <div><b>Based in</b>India · <span id="tz">IST</span></div>
+        </div>
+      </div>
+
+      <div class="lanyard-stage" aria-label="ID card — drag it">
+        <div class="lanyard" id="lanyard">
+          <div class="strap"></div>
+          <div class="clip"></div>
+          <div class="idcard" id="idcard">
+            <div class="sheen"></div>
+            <div class="head"><span>DEV·PASS / 2026</span><span class="chip"></span></div>
+            <div class="photo">
+              <img src="../public/assets/personalpic.jpeg" alt="Portrait of Subham Das" draggable="false" />
+              <div class="scan"></div>
+            </div>
+            <div class="who">
+              <div class="name">Subham Das</div>
+              <div class="role">// software engineer</div>
+            </div>
+            <div class="fields">
+              <div><span>ACCESS</span><b>ALL AREAS</b></div>
+              <div><span>CLEARANCE</span><b>CURIOUS</b></div>
+              <div><span>COFFEE</span><b>REQUIRED</b></div>
+              <div><span>BUGS</span><b>SQUASHED</b></div>
+            </div>
+            <div class="barcode"></div>
+          </div>
+        </div>
+        <div class="drag-hint">grab the card. fling it.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MARQUEE ================= -->
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>design-minded engineer <i>✦</i> <span class="m">SHIPS ON FRIDAYS</span> <i>✦</i> full-stack <i>✦</i> <span class="m">READS THE DOCS</span> <i>✦</i> ai tooling <i>✦</i> <span class="m">NAMES VARIABLES WELL</span> <i>✦</i></span>
+      <span>design-minded engineer <i>✦</i> <span class="m">SHIPS ON FRIDAYS</span> <i>✦</i> full-stack <i>✦</i> <span class="m">READS THE DOCS</span> <i>✦</i> ai tooling <i>✦</i> <span class="m">NAMES VARIABLES WELL</span> <i>✦</i></span>
+    </div>
+  </div>
+
+  <!-- ================= ABOUT / BENTO ================= -->
+  <section class="sec" id="about" data-sec="about">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-tag"><b>01</b> about</div>
+          <h2>A little <em>context</em>.</h2>
+        </div>
+        <p>// the short version, in boxes. hover around — some of them are paying attention.</p>
+      </div>
+
+      <div class="bento">
+        <div class="tile t-intro">
+          <div class="lbl"><span>readme.md</span><span>~ 40s read</span></div>
+          <p>I write software at the seam between <em>engineering</em> and <em>design</em> — the place where a 40ms interaction and a clean API matter equally. Lately: developer tools, AI-assisted workflows, and interfaces with a sense of humour.</p>
+          <div class="sig"><span class="tag">systems thinker</span><span class="tag">pixel pusher</span><span class="tag">docs enjoyer</span><span class="tag">tea &gt; coffee (lies)</span></div>
+        </div>
+
+        <div class="tile semi t-globe">
+          <div class="lbl"><span>whereabouts</span><span id="globe-lon">78°E</span></div>
+          <pre id="globe" aria-hidden="true"></pre>
+          <div class="loc"><b>India</b><span id="local-time">--:--</span></div>
+        </div>
+
+        <div class="tile light t-stat">
+          <div class="lbl"><span>commits / yr</span><span>git</span></div>
+          <div class="num"><span data-count="1284">0</span><small>+</small></div>
+        </div>
+        <div class="tile t-stat">
+          <div class="lbl"><span>projects shipped</span><span>prod</span></div>
+          <div class="num"><span data-count="23">0</span><small>✦</small></div>
+        </div>
+
+        <div class="tile semi t-now">
+          <div class="lbl"><span>now.txt</span><span>updated dec 2026</span></div>
+          <ul>
+            <li><span>building</span><b>a local-first notes app <i>↗</i></b></li>
+            <li><span>learning</span><b>Rust, slowly. Lifetimes, painfully.</b></li>
+            <li><span>reading</span><b>Designing Data-Intensive Apps</b></li>
+            <li><span>playing</span><b>chess, badly · 1180 elo</b></li>
+          </ul>
+        </div>
+
+        <div class="tile t-heat">
+          <div class="lbl"><span>activity · last 26 weeks</span><span id="heat-total">—</span></div>
+          <div class="heat" id="heat"></div>
+          <div class="foot"><span>jun</span><span>less <b style="color:var(--ember)">▪▪▪</b> more</span><span>dec</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WORK / 3D CARDS ================= -->
+  <section class="sec" id="work" data-sec="work">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-tag"><b>02</b> selected work</div>
+          <h2>Things I've <em>built</em>.</h2>
+        </div>
+        <p>// tilt them. click to flip — there's a terminal on the back of every one.</p>
+      </div>
+
+      <div class="projects">
+        <!-- featured -->
+        <div class="card-scene wide enter">
+          <div class="card" data-art="waves" tabindex="0">
+            <div class="face front">
+              <pre class="art"></pre>
+              <div class="glare"></div>
+              <div class="big-num">01</div>
+              <div class="content">
+                <div class="top"><span class="idx"><b>01</b> / featured · 2026</span><span class="badge"><i></i>live</span></div>
+                <div>
+                  <h3>Drift<em>wood</em></h3>
+                  <p class="desc">A local-first notes app that syncs through CRDTs, works fully offline, and never shows you a spinner.</p>
+                </div>
+                <div class="bottom">
+                  <div class="chips"><span>TypeScript</span><span>React</span><span>Yjs</span><span>IndexedDB</span></div>
+                  <span class="flip-btn">flip</span>
+                </div>
+              </div>
+            </div>
+            <div class="face back">
+              <button class="close">esc ✕</button>
+              <h4>driftwood</h4>
+              <div class="term">
+                <div><span class="c">$</span> cat stats.json</div>
+                <div><span class="k">users</span>: <span class="g">2,400+</span> &nbsp; <span class="k">p95 sync</span>: <span class="g">38ms</span></div>
+                <div><span class="k">offline</span>: <span class="g">100%</span> &nbsp; <span class="k">spinners</span>: <span class="g">0</span></div>
+                <div class="c" style="margin-top:10px">// what I did</div>
+                <div>→ designed the sync protocol + conflict UX</div>
+                <div>→ built the editor on ProseMirror</div>
+                <div>→ shipped desktop via Tauri</div>
+              </div>
+              <div class="links"><a href="#">view live ↗</a><a class="o" href="#">source</a><a class="o" href="#">case study</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-scene enter">
+          <div class="card" data-art="rain" tabindex="0">
+            <div class="face front">
+              <pre class="art"></pre>
+              <div class="glare"></div>
+              <div class="big-num">02</div>
+              <div class="content">
+                <div class="top"><span class="idx"><b>02</b> / cli · 2025</span><span class="badge"><i></i>oss</span></div>
+                <div>
+                  <h3>Quill <em>CLI</em></h3>
+                  <p class="desc">Reads your diff, drafts the commit message you'd write if you weren't tired.</p>
+                </div>
+                <div class="bottom">
+                  <div class="chips"><span>Go</span><span>Claude API</span><span>Cobra</span></div>
+                  <span class="flip-btn">flip</span>
+                </div>
+              </div>
+            </div>
+            <div class="face back">
+              <button class="close">esc ✕</button>
+              <h4>quill</h4>
+              <div class="term">
+                <div><span class="c">$</span> quill --staged</div>
+                <div class="g">feat(auth): add refresh-token rotation</div>
+                <div class="c">  ✓ 1.2s · 0 hallucinated files</div>
+                <div class="c" style="margin-top:10px">// numbers</div>
+                <div>→ <span class="k">1.1k</span> github stars</div>
+                <div>→ used by 3 teams at work</div>
+              </div>
+              <div class="links"><a href="#">github ↗</a><a class="o" href="#">docs</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-scene enter">
+          <div class="card" data-art="ripple" tabindex="0">
+            <div class="face front">
+              <pre class="art"></pre>
+              <div class="glare"></div>
+              <div class="big-num">03</div>
+              <div class="content">
+                <div class="top"><span class="idx"><b>03</b> / web · 2025</span><span class="badge"><i></i>live</span></div>
+                <div>
+                  <h3><em>Pulse</em></h3>
+                  <p class="desc">Uptime + latency monitoring for side projects, with alerts that aren't annoying.</p>
+                </div>
+                <div class="bottom">
+                  <div class="chips"><span>Next.js</span><span>Postgres</span><span>WebSockets</span></div>
+                  <span class="flip-btn">flip</span>
+                </div>
+              </div>
+            </div>
+            <div class="face back">
+              <button class="close">esc ✕</button>
+              <h4>pulse</h4>
+              <div class="term">
+                <div><span class="c">$</span> pulse status --all</div>
+                <div><span class="g">●</span> api.myapp.dev &nbsp;<span class="c">42ms</span></div>
+                <div><span class="g">●</span> blog.myapp.dev <span class="c">18ms</span></div>
+                <div><span class="k">●</span> legacy.myapp &nbsp;&nbsp;<span class="k">timeout</span></div>
+                <div class="c" style="margin-top:10px">// checks 40k endpoints / min</div>
+              </div>
+              <div class="links"><a href="#">try it ↗</a><a class="o" href="#">source</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-scene enter">
+          <div class="card" data-art="life" tabindex="0">
+            <div class="face front">
+              <pre class="art"></pre>
+              <div class="glare"></div>
+              <div class="big-num">04</div>
+              <div class="content">
+                <div class="top"><span class="idx"><b>04</b> / ml · 2024</span><span class="badge"><i></i>learning</span></div>
+                <div>
+                  <h3>tiny<em>tensor</em></h3>
+                  <p class="desc">An autograd engine from scratch — written to finally, actually understand backprop.</p>
+                </div>
+                <div class="bottom">
+                  <div class="chips"><span>Python</span><span>NumPy</span></div>
+                  <span class="flip-btn">flip</span>
+                </div>
+              </div>
+            </div>
+            <div class="face back">
+              <button class="close">esc ✕</button>
+              <h4>tinytensor</h4>
+              <div class="term">
+                <div><span class="c">&gt;&gt;&gt;</span> loss.backward()</div>
+                <div class="g">grad ok · matches pytorch to 1e-6</div>
+                <div class="c" style="margin-top:10px">// trained an MNIST MLP to 97.8%</div>
+                <div>→ 600 lines, zero magic</div>
+              </div>
+              <div class="links"><a href="#">notebook ↗</a><a class="o" href="#">blog post</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-scene enter">
+          <div class="card" data-art="bars" tabindex="0">
+            <div class="face front">
+              <pre class="art"></pre>
+              <div class="glare"></div>
+              <div class="big-num">05</div>
+              <div class="content">
+                <div class="top"><span class="idx"><b>05</b> / plugin · 2024</span><span class="badge"><i></i>3k installs</span></div>
+                <div>
+                  <h3><em>Loom</em></h3>
+                  <p class="desc">A Figma plugin that writes the boring half of your React components.</p>
+                </div>
+                <div class="bottom">
+                  <div class="chips"><span>Figma API</span><span>TS</span><span>AST</span></div>
+                  <span class="flip-btn">flip</span>
+                </div>
+              </div>
+            </div>
+            <div class="face back">
+              <button class="close">esc ✕</button>
+              <h4>loom</h4>
+              <div class="term">
+                <div><span class="c">$</span> loom export ./Button</div>
+                <div class="g">✓ Button.tsx · Button.stories.tsx</div>
+                <div class="c" style="margin-top:10px">// saves ~2h per component</div>
+                <div>→ maps tokens to tailwind classes</div>
+              </div>
+              <div class="links"><a href="#">figma ↗</a><a class="o" href="#">source</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LOG / GIT GRAPH ================= -->
+  <section class="sec" id="log" data-sec="log">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-tag"><b>03</b> experience</div>
+          <h2>The commit <em>history</em>.</h2>
+        </div>
+        <p>// hover a commit to expand it. force-push not permitted.</p>
+      </div>
+
+      <div class="window reveal">
+        <div class="bar"><i></i><i></i><i></i><span>~/subham — git log --graph</span></div>
+        <div class="gitlog">
+          <div class="cmd"><b>$</b> git log --graph --oneline --decorate career</div>
+          <div class="commit open">
+            <div class="graph">*</div>
+            <div class="row"><span class="hash">a3f9c12</span><span class="ref head">(HEAD → now)</span><span class="msg">Software Engineer @ Your Company</span><span class="when">2025 — present</span></div>
+            <div class="detail"><div><p>Building internal developer tooling and AI-assisted workflows. Cut CI time by 40%, shipped a design system used by 6 product teams.</p></div></div>
+          </div>
+          <div class="commit">
+            <div class="graph">*</div>
+            <div class="row"><span class="hash">7be21d0</span><span class="msg">SDE Intern @ Some Startup</span><span class="when">2024</span></div>
+            <div class="detail"><div><p>Rebuilt the onboarding flow (conversion +18%), wrote the first real test suite, learned what "on-call" means at 3am.</p></div></div>
+          </div>
+          <div class="commit">
+            <div class="graph">*</div>
+            <div class="row"><span class="hash">e04c9aa</span><span class="ref">(oss)</span><span class="msg">Open-source contributor</span><span class="when">2023 —</span></div>
+            <div class="detail"><div><p>Patches to a few dev tools you've probably used. Mostly docs, then bugs, then features — the classic arc.</p></div></div>
+          </div>
+          <div class="commit">
+            <div class="graph">*</div>
+            <div class="row"><span class="hash">51d7f3b</span><span class="ref">(tag: v1.0)</span><span class="msg">B.Tech, Computer Science</span><span class="when">2021 — 2025</span></div>
+            <div class="detail"><div><p>Algorithms, operating systems, and far too many hackathons. Led the college dev club.</p></div></div>
+          </div>
+          <div class="commit">
+            <div class="graph">*</div>
+            <div class="row"><span class="hash">0000001</span><span class="msg">initial commit: print("hello world")</span><span class="when">2019</span></div>
+            <div class="detail"><div><p>It worked first try. Nothing has worked first try since.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STACK / KEYBOARD ================= -->
+  <section class="sec" id="stack" data-sec="stack">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-tag"><b>04</b> stack</div>
+          <h2>Tools of the <em>trade</em>.</h2>
+        </div>
+        <p>// this keyboard works. try typing R, T, G or C on yours.</p>
+      </div>
+
+      <div class="kb-wrap">
+        <div class="keyboard" id="keyboard">
+          <div class="lcd"><span id="lcd">&gt; press a key_</span><span class="hint">[ hover · click · type ]</span></div>
+          <div class="keys" id="keys"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact" id="contact" data-sec="say hi">
+    <div class="wrap">
+      <div class="sec-tag reveal"><b>05</b> say hi</div>
+      <h2 class="reveal">Let's build<br/>something <em>odd</em>.</h2>
+
+      <div class="contact-grid">
+        <div class="links-list reveal">
+          <a href="mailto:hello@yourdomain.dev">Email <span>hello@yourdomain.dev</span></a>
+          <a href="#">GitHub <span>@your-handle</span></a>
+          <a href="#">LinkedIn <span>/in/your-handle</span></a>
+          <a href="#">Résumé <span>pdf · 1 page</span></a>
+        </div>
+
+        <div class="window shell reveal">
+          <div class="bar"><i></i><i></i><i></i><span>guest@subham.das — zsh</span></div>
+          <div class="out" id="out">
+            <div class="c">Last login: <span id="lastlogin"></span> on ttys001</div>
+            <div>Welcome. Type <span class="k">help</span> to see what this can do.</div>
+          </div>
+          <div class="suggest">
+            <button data-cmd="help">help</button>
+            <button data-cmd="whoami">whoami</button>
+            <button data-cmd="email">email</button>
+            <button data-cmd="sudo hire subham">sudo hire subham</button>
+          </div>
+          <form id="shell-form" autocomplete="off">
+            <label for="shell-in">guest@subham ~ %</label>
+            <input id="shell-in" spellcheck="false" aria-label="terminal input" />
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <pre class="ground" id="ground" aria-hidden="true"></pre>
+      <div class="foot-row">
+        <span>© 2026 <b>Subham Das</b> · hand-built, no templates</span>
+        <span>the critter's name is <b>miku</b>. please scroll gently.</span>
+        <a href="#top">↑ back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= BIT, the critter ================= -->
+  <div class="critter-layer" aria-hidden="true">
+    <div class="rail"></div>
+    <div class="rail-ticks" id="ticks"></div>
+    <div class="thread" id="thread"></div>
+    <div class="thread snap" id="thread-snap" style="height:0"></div>
+    <div class="critter" id="critter" title="this is miku. be nice.">
+      <div class="body">
+        <div class="stars" id="stars"><span>✦</span><span>★</span><span>✧</span><span>✦</span></div>
+        <div class="screen"></div>
+        <pre id="bit"></pre>
+        <pre class="prop left" id="prop"></pre>
+        <div class="bubble" id="bubble"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
